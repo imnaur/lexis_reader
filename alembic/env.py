@@ -20,7 +20,10 @@ if config.config_file_name is not None:
     fileConfig(config.config_file_name)
 
 from src.core.database import Base
-
+from src.models.user import User
+from src.models.book import Book
+from src.models.word import UserWord
+from src.models.progress import ReadingProgress
 target_metadata = Base.metadata
 
 

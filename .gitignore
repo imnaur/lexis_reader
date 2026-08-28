@@ -219,3 +219,5 @@ __marimo__/
 sqlite
 __pycache__
 psycopg2
+.idea
+.idea/

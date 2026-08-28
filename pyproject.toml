@@ -3,7 +3,7 @@ name = "lexis-reader"
 version = "0.1.0"
 description = ""
 authors = [
-    {name = "Nargiza Imasheva",email = "imnaur@bk.ru"}
+    {name = "Nargiza Imasheva",email = "imnaur@gmx.de"}
 ]
 readme = "README.md"
 requires-python = ">=3.13"

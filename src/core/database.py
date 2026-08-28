@@ -1,4 +1,5 @@
 import os
+from collections.abc import AsyncGenerator
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -26,3 +27,11 @@ AsyncSessionLocal = async_sessionmaker(
 
 class Base(DeclarativeBase):
     pass
+
+async def get_db() -> AsyncGenerator[AsyncSession, None]:
+    """
+    An asynchronous session generator for FastAPI's `Depends()`.
+    Opens a session when a request begins and closes it when the request is complete.
+    """
+    async with AsyncSessionLocal() as session:
+        yield session

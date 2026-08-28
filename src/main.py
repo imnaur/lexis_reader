@@ -14,3 +14,6 @@ if __name__ == '__main__':
     print_hi('PyCharm')
 
 # See PyCharm help at https://www.jetbrains.com/help/pycharm/
+
+
+#Собери все роутеры в главном файле приложения через app.include_router(), добавь настройки CORS (если нужно) и запусти сервер через Uvicorn.

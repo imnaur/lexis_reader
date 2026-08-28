@@ -1,0 +1,21 @@
+from pydantic import BaseModel, Field
+
+
+class BookBase(BaseModel):
+    title: str = Field(..., max_length=255)
+    author: str = Field(..., max_length=110)
+    original_language: str | None = None
+    year_of_publication: int | None = None
+
+
+class BookCreate(BookBase):
+    file_path: str
+
+
+class BookResponse(BookBase):
+    id: int
+    user_id: int
+    file_path: str
+
+    class Config:
+        from_attributes = True

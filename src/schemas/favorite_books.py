@@ -9,3 +9,8 @@ class FavoriteBooksResponse(BaseModel):
 
     class Config:
         from_attributes = True
+
+
+class FavoriteBooksCreate(BaseModel):
+    book_id: int
+    status: str = "want_to_read"

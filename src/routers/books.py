@@ -19,6 +19,6 @@ async def get_my_books(db: AsyncSession = Depends(get_db)):
 async def delete_book(book_id: int, db: AsyncSession = Depends(get_db)):
     book = await get_book_by_id(db=db, book_id=book_id)
     if not book:
-        raise HTTPException(status_code=404, detail="Книга не найдено")
+        raise HTTPException(status_code=404, detail="Книга не найдена")
     await delete_user_book(db=db, db_book=book)
     return None

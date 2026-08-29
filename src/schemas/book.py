@@ -1,6 +1,6 @@
 from pydantic import BaseModel, Field
 
-
+#only admin can add a book
 class BookBase(BaseModel):
     title: str = Field(..., max_length=255)
     author: str = Field(..., max_length=110)

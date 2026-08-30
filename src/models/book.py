@@ -13,3 +13,4 @@ class Book(Base):
     description: Mapped[str | None] = mapped_column(Text, nullable=True)
     year_of_publication: Mapped[int | None] = mapped_column(Integer, nullable=True)
     file_path: Mapped[str] = mapped_column(String(500))
+    genre: Mapped[str | None] = mapped_column(String(100), nullable=True)

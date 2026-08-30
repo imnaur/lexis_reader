@@ -20,3 +20,14 @@ class UserResponse(BaseModel):
 
     class Config:
         from_attributes = True
+
+
+class LoginSchema(BaseModel):
+    email: str
+    password: str
+
+
+class UpdatePassword(BaseModel):
+    id: int
+    email: EmailStr
+    password: str = Field(..., min_length=6)
